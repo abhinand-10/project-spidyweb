@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>spider-man</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="https://www.pngmart.com/files/23/Spider-Man-Logo-PNG-Isolated-Pic.png" alt="logo" >
+            </div>
+            <nav class="nav-links">
+                <a href="#movie-section">Movies</a>
+                <a href="#animated-section">Animated Movies</a>
+                <a href="#web-series-section">TV Shows</a>
+                <a href="#comics-section">Comics</a>
+            </nav>
+            <div class="nav-cta">
+                <a href="sign_up">signup</a>
+                <a href="login">login</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="media-section" id="movies-section">
+            <h2 class="section-title">Movies</h2>
+            <div class="slider-container">
+                <button class="slider-btn prev-btn" onclick="scrollSlider(this, -1)">&#10094;</button>
+                <div class="media-grid">
+
+                    <a href="no_way_home.html" class="media-card-link" style="text-decoration: none; color: inherit;">
+                        <div class="media-card">
+                            <div class="poster-container">
+                                <img src="https://tse1.explicit.bing.net/th/id/OIP.HfPXqzE8ONicvR3EEoDhvAHaLH?cb=thfvnextfalcon2&rs=1&pid=ImgDetMain&o=7&rm=3" alt="brand new day" class="poster">
+                                <div class="rating-badge">★ 7.4</div>
+                                <div class="year-badge">2026</div>
+                            </div>
+                            <h3 class="media-title">Spider-Man Brand New Day</h3>
+                        </div>
+                    </a>
+
+                    <div class="media-card">
+                        <div class="poster-container">
+                            <img src="https://cdn.marvel.com/content/1x/snh_online_6072x9000_hero_03_opt.jpg" alt="now way home" class="poster">
+                            <div class="rating-badge">★8.1</div>
+                            <div class="year-badge">2021</div>
+                        </div>
+                        <h3 class="media-title">Spider-Man No Way Home</h3>
+                    </div>
+
+                    <div class="media-card">
+                        <div class="poster-container">
+                            <img src="https://tse3.mm.bing.net/th/id/OIP.oOLXCksmbhAjjbzETVUWUgHaK8?cb=thfvnextfalcon2&rs=1&pid=ImgDetMain&o=7&rm=3" alt="home coming" class="poster">
+                            <div class="rating-badge"> ★7.5</div>
+                            <div class="year-badge">2019</div>
+                        </div>
+                        <h3 class="media-title">Spider-Man: Far From Home</h3>
+                    </div>
+
+                    <div class="media-card">
+                        <div class="poster-container">
+                            <img src="https://tse3.mm.bing.net/th/id/OIP.sXG_M7GUNBueFzmGnkZswQHaK_?cb=thfvnextfalcon2&rs=1&pid=ImgDetMain&o=7&rm=3" alt="homecoming" class="poster">
+                            <div class="rating-badge">★7.1</div>
+                            <div class="year-badge">2017</div>
+                        </div>
+                        <h3 class="media-title">Spider-Man: Homecoming</h3>
+                    </div>
+
+                    <div class="media-card">
+                        <div class="poster-container">
+                            <img src="https://tse1.explicit.bing.net/th/id/OIP.CXou8F8CiS-SlNgFHsrinwHaK9?cb=thfvnextfalcon2&rs=1&pid=ImgDetMain&o=7&rm=3" alt="homecoming" class="poster">
+                            <div class="rating-badge">★6.6</div>
+                            <div class="year-badge">2014</div>
+                        </div>
+                        <h3 class="media-title">The Amazing Spider-Man 2</h3>
+                    </div>
+
+                    <div class="media-card">
+                        <div class="poster-container">
+                            <img src="https://image.tmdb.org/t/p/original/kPh650L7eUv38c9MNbX3LiJ9hnN.jpg" alt="homecoming" class="poster">
+                            <div class="rating-badge">★6.9</div>
+                            <div class="year-badge">2012</div>
+                        </div>
+                        <h3 class="media-title">The Amazing Spider-Man</h3>
+                    </div>
+
+                    <div class="media-card">
+                        <div class="poster-container">
+                            <img src="https://image.tmdb.org/t/p/original/hQyIZMlMZoEx2nhyPtPQyBtlwKp.jpg" alt="homecoming" class="poster">
+                            <div class="rating-badge">★6.3</div>
+                            <div class="year-badge">2007</div>
+                        </div>
+                        <h3 class="media-title">Spider-Man 3</h3>
+                    </div>
+
+                    <div class="media-card">
+                        <div class="poster-container">
+                            <img src="https://i.etsystatic.com/22518473/r/il/235e83/2562696099/il_1140xN.2562696099_8lbr.jpg" alt="homecoming" class="poster">
+                            <div class="rating-badge">★7.5</div>
+                            <div class="year-badge">2004</div>
+                        </div>
+                        <h3 class="media-title">Spider-Man 2</h3>
+                    </div>
+
+                    <div class="media-card">
+                        <div class="poster-container">
+                            <img src="https://image.tmdb.org/t/p/original/kjdJntyBeEvqm9w97QGBdxPptzj.jpg" alt="homecoming" class="poster">
+                            <div class="rating-badge">★7.4</div>
+                            <div class="year-badge">2002</div>
+                        </div>
+                        <h3 class="media-title">Spider-Man</h3>
+                    </div>
+
+                </div>
+
+                <button class="slider-btn next-btn" onclick="scrollSlider(this, 1)">&#10095;</button>
+
+            </div>
+        </section>
+
+
+        <section class="media-section" id="animated-section">
+            <h2 class="section-title">Animated Movies</h2>
+            <div class="slider-container">
+                <button class="slider-btn prev-btn" onclick="scrollSlider(this, -1)">&#10094;</button>
+                
+                <div class="media-grid">
+
+                    <div class="media-card">
+                        <div class="poster-container">
+                            <img src="https://tse3.mm.bing.net/th/id/OIP.RNL6pB8-hUTokT0skCzbtAHaL1?cb=thfvnextfalcon2&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Beyond the Spider-Verse" class="poster">
+                            <div class="rating-badge">★ TBD</div>
+                            <div class="year-badge">Upcoming</div>
+                        </div>
+                        <h3 class="media-title">Spider-Man: Beyond the Spider-Verse</h3>
+                    </div>
+
+                    <div class="media-card">
+                        <div class="poster-container">
+                            <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/674b36f0-7771-4188-b382-ade2d495544a/dfyo68y-942732c1-05f3-4384-b539-57d213f4c8ef.png/v1/fill/w_715,h_1118,q_70,strp/spider_man_across_the_spider_verse_poster_by_iamtherealnova_dfyo68y-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9OTcxMiIsInBhdGgiOiJcL2ZcLzY3NGIzNmYwLTc3NzEtNDE4OC1iMzgyLWFkZTJkNDk1NTQ0YVwvZGZ5bzY4eS05NDI3MzJjMS0wNWYzLTQzODQtYjUzOS01N2QyMTNmNGM4ZWYucG5nIiwid2lkdGgiOiI8PTYyMTYifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.sGRSkAUvEkc5ldzJItoUVzwfoYIIWdri_t3AHiKMB4U" alt="Across the Spider-Verse" class="poster">
+                            <div class="rating-badge">★ 8.6</div>
+                            <div class="year-badge">2023</div>
+                        </div>
+                        <h3 class="media-title">Spider-Man: Across the Spider-Verse</h3>
+                    </div>
+
+                    <div class="media-card">
+                        <div class="poster-container">
+                            <img src="https://tse4.mm.bing.net/th/id/OIP._AAALuYsmqGa7Mv7RoHsSAHaK-?cb=thfvnextfalcon2&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Into the Spider-Verse" class="poster">
+                            <div class="rating-badge">★ 8.4</div>
+                            <div class="year-badge">2018</div>
+                        </div>
+                        <h3 class="media-title">Spider-Man: Into the Spider-Verse</h3>
+                    </div> 
+
+                    <div class="media-card">
+                        <div class="poster-container">
+                            <img src="https://image.tmdb.org/t/p/original/91hqeylCZsMLfcBuuflaVJ5w2nm.jpg" alt="Ultimate Spider-Man" class="poster">
+                            <div class="rating-badge">★ 7.2</div>
+                            <div class="year-badge">2012</div>
+                        </div>
+                        <h3 class="media-title">Ultimate Spider-Man</h3>
+                    </div>
+
+                    <div class="media-card">
+                        <div class="poster-container">
+                            <img src="https://tse4.mm.bing.net/th/id/OIP.HLswrh9X5OU4APTFcZFLEQHaLH?cb=thfvnextfalcon2&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Spider-Man Unlimited" class="poster">
+                            <div class="rating-badge">★ 6.5</div>
+                            <div class="year-badge">1999</div>
+                        </div>
+                        <h3 class="media-title">Spider-Man Unlimited</h3>
+                    </div>
+
+                    <div class="media-card">
+                        <div class="poster-container">
+                            <img src="https://image.tmdb.org/t/p/original/1BX1HZZqDoLDx9Ry4oET6dA9293.jpg" alt="Spider-Man 1967" class="poster">
+                            <div class="rating-badge">★ 7.0</div>
+                            <div class="year-badge">1967</div>
+                        </div>
+                        <h3 class="media-title">Spider-Man (Classic Animated)</h3>
+                    </div>
+
+                </div>
+                <button class="slider-btn next-btn" onclick="scrollSlider(this, 1)">&#10095;</button>
+
+            </div>
+        </section>
+
+
+
+
+
+
+        <section class="media-section" id="web-series-section">
+            <h2 class="section-title">Web Series</h2>
+            <div class="slider-container">
+                
+                <div class="media-grid">
+
+                    <div class="media-card">
+                        <div class="poster-container">
+                            <img src="https://tse2.mm.bing.net/th/id/OIP.11tanyrUmbShpMdCze7J4gHaLP?cb=thfvnextfalcon2&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Beyond the Spider-Verse" class="poster">
+                            <div class="rating-badge">★ 7.9</div>
+                            <div class="year-badge">2026</div>
+                        </div>
+                        <h3 class="media-title">Spider-Noir</h3>
+                    </div>
+
+
+                </div>
+
+            </div>
+        </section>
+
+
+        
+
+
+
+
+
+
+
+
+        <section class="media-section" id="comics-section">
+            <h2 class="section-title">comic books</h2>
+            <div class="slider-container">
+                <button class="slider-btn prev-btn" onclick="scrollSlider(this, -1)">&#10094;</button>
+                
+                <div class="media-grid">
+
+                    <div class="media-card">
+                        <div class="poster-container">
+                            <img src="https://cdn.marvel.com/u/prod/marvel/i/mg/6/70/67f52630b9c1d/clean.jpg" alt="Beyond the Spider-Verse" class="poster">
+                            <div class="rating-badge"></div>
+                            <div class="year-badge">2025</div>
+                        </div>
+                        <h3 class="media-title">The Amazing Spider-Man (2025) #30</h3>
+                    </div>
+
+                    <div class="media-card">
+                        <div class="poster-container">
+                            <img src="https://mlpnk72yciwc.i.optimole.com/cqhiHLc.IIZS~2ef73/w:auto/h:auto/q:75/https://bleedingcool.com/wp-content/uploads/2025/08/VENOM2025252_Silva_Homage.jpeg" alt="Across the Spider-Verse" class="poster">
+                            <div class="rating-badge"></div>
+                            <div class="year-badge">2026</div>
+                        </div>
+                        <h3 class="media-title">Venom</h3>
+                    </div>
+
+                    <div class="media-card">
+                        <div class="poster-container">
+                            <img src="https://tse4.mm.bing.net/th/id/OIP.5e1YPxLvurxCkyH5N48xaAHaLY?cb=thfvnextfalcon2&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Into the Spider-Verse" class="poster">
+                            <div class="rating-badge"></div>
+                            <div class="year-badge">2025</div>
+                        </div>
+                        <h3 class="media-title">Spider-Man & Wolverine</h3>
+                    </div> 
+
+                    <div class="media-card">
+                        <div class="poster-container">
+                            <img src="https://i.pinimg.com/originals/60/63/1f/60631f955bb806b719829952e1d63b5b.jpg" alt="Ultimate Spider-Man" class="poster">
+                            <div class="rating-badge"></div>
+                            <div class="year-badge">2012</div>
+                        </div>
+                        <h3 class="media-title">Iron Man</h3>
+                    </div>
+
+                    <div class="media-card">
+                        <div class="poster-container">
+                            <img src="https://tse4.mm.bing.net/th/id/OIP.toq2iIujRl5dDoPzr-J15gHaLY?cb=thfvnextfalcon2&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Spider-Man Unlimited" class="poster">
+                            <div class="rating-badge"></div>
+                            <div class="year-badge">2026</div>
+                        </div>
+                        <h3 class="media-title">All-New Spider-Gwen: The Ghost-Spider</h3>
+                    </div>
+
+                    <div class="media-card">
+                        <div class="poster-container">
+                            <img src="https://tse2.mm.bing.net/th/id/OIP.qxeduVQPhOdeW0JvkxXbugHaLP?cb=thfvnextfalcon2&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Spider-Man 1967" class="poster">
+                            <div class="rating-badge"></div>
+                            <div class="year-badge">2025</div>
+                        </div>
+                        <h3 class="media-title">Marvel Rivals Infinity Comic</h3>
+                    </div>
+
+                </div>
+                <button class="slider-btn next-btn" onclick="scrollSlider(this, 1)">&#10095;</button>
+
+            </div>
+        </section>
+
+
+
+
+
+
+
+
+
+    </main>
+    <script src="spidy.js"></script>
+</body>
+</html>
